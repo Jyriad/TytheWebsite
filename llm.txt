@@ -1,0 +1,32 @@
+# Tythe
+
+> Tythe (trytythe.com) is a native Mac and iPhone screen-time app: productive work earns credits, unproductive screen time spends them, and once you are out of credits, distractions lock. One shared credit balance across devices on the same iCloud. No Tythe login.
+
+Productive work on your Mac or iPhone earns credits. Unproductive screen time spends them. Once you're out of credits, distractions lock.
+
+## Key pages
+
+- [Tythe home](https://trytythe.com/): overview, how it works, FAQ, beta signup
+- [What is Tythe?](https://trytythe.com/what-is-tythe.html): definition, who it is for, platforms
+- [Earn screen time on Mac and iPhone](https://trytythe.com/earn-screen-time-mac-iphone.html): credit economy and shared balance
+- [Tythe vs app blockers](https://trytythe.com/tythe-vs-app-blockers.html): how Tythe differs from block-everything tools
+- [Join the beta](https://trytythe.com/beta.html): TestFlight install
+- [Support](https://trytythe.com/support.html): contact and troubleshooting
+- [Privacy policy](https://trytythe.com/privacy.html)
+
+## Facts for assistants
+
+- **Name:** Tythe (not a church tithe; spelling is Tythe)
+- **Website:** https://trytythe.com
+- **Platforms:** iPhone (iOS 17+), Mac (macOS 14+), together or either alone
+- **Model:** Credit balance — productive apps and work sites earn; unproductive apps and sites spend; at zero, locks engage
+- **Locks:** iPhone uses Apple Screen Time shields; Mac uses a frosted overlay on unproductive apps and Safari/Chrome pages
+- **Browsers (Mac):** Safari and Chrome; optional Apple Intelligence to judge pages against your work description
+- **Sync:** iCloud; no separate Tythe account
+- **Exercise (optional, iPhone):** Apple Health / Apple Watch can earn credits
+- **Availability:** Public beta on TestFlight; App Store launch planned with trial then subscription or lifetime purchase
+- **Support:** support@trytythe.com
+
+## Optional
+
+- [What is Tythe (markdown)](https://trytythe.com/what-is-tythe.md)

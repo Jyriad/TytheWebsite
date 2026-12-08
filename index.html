@@ -4,7 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tythe: stop scrolling, earn your screen time</title>
-  <meta name="description" content="Work in the apps that matter, earn credits, then spend them on the apps you enjoy. Run out, and they lock until you earn more. For Mac and iPhone.">
+  <meta name="description" content="Tythe is a Mac and iPhone app: productive work earns credits, unproductive screen time spends them, and distractions lock at zero. One shared balance on iCloud.">
+  <link rel="canonical" href="https://trytythe.com/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -18,7 +19,105 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="style.css?v=20251202">
+  <link rel="stylesheet" href="style.css?v=20251208">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://trytythe.com/#website",
+        "url": "https://trytythe.com/",
+        "name": "Tythe",
+        "description": "Native Mac and iPhone screen-time app — earn credits with productive work, spend on leisure, lock distractions at zero.",
+        "publisher": { "@id": "https://trytythe.com/#organization" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://trytythe.com/#organization",
+        "name": "Tythe",
+        "url": "https://trytythe.com/",
+        "email": "support@trytythe.com"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://trytythe.com/#app",
+        "name": "Tythe",
+        "url": "https://trytythe.com/",
+        "applicationCategory": "ProductivityApplication",
+        "operatingSystem": "iOS, macOS",
+        "description": "Productive work on your Mac or iPhone earns credits. Unproductive screen time spends them. Once you're out of credits, distractions lock.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "Free lifetime access for beta testers on TestFlight before App Store launch"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do I need both a Mac and an iPhone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Tythe works on an iPhone on its own, a Mac on its own, or both together. With both, they share one balance."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes — while Tythe is in Beta on TestFlight, access is free for life for people who join before the App Store launch. After launch, the App Store version will offer a free trial, then a monthly subscription or a lifetime purchase. Prices appear in the app, not on this site."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who decides what's productive?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You do. You choose your productive and unproductive apps. On your Mac you can also describe your work, add websites, and correct any page Tythe gets wrong so it learns."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens when I run out of credits?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your unproductive apps lock. On iPhone you'll see a Screen Time lock screen; on Mac a frosted lock screen covers the app. Do more productive work and they unlock automatically. Your productive apps always stay open."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which browsers work on Mac?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Safari and Chrome."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to my data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your activity stays on your devices and in your own private iCloud, which we can't see. Tythe can send a short anonymous daily summary to help improve the app, with no app or website names, times or health data. You can switch it off in Settings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What do I need?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "An iPhone with iOS 17 or later, or a Mac with macOS 14 or later. Both devices need to be signed in to the same Apple Account with iCloud Drive on to share a balance."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <div class="site-atmosphere" aria-hidden="true">
@@ -36,6 +135,7 @@
       </a>
       <div class="nav-links">
         <a href="#how">How it works</a>
+        <a href="what-is-tythe.html">About</a>
         <a href="#features">Features</a>
         <a href="#pricing">Beta</a>
         <a href="#faq">FAQ</a>
@@ -54,7 +154,7 @@
             <span class="hero-title-line">Your</span>
             <span class="hero-title-line"><span class="hl-orange">Screen time</span></span>
           </h1>
-          <p class="lead">Work in the apps that matter, earn credits, then spend them on the apps you enjoy. Run out, and those apps lock until you earn more.</p>
+          <p class="lead">Tythe on Mac and iPhone: productive work earns credits, unproductive screen time spends them, and once you're out of credits, distractions lock.</p>
           <div class="hero-actions">
             <a class="button" href="beta.html">Join the beta</a>
             <a class="button button-ghost" href="#how">See how it works</a>
@@ -75,7 +175,7 @@
           <div class="step-copy">
             <span class="step-num">1</span>
             <h3>Choose what <span class="hl-teal">earns</span> and what <span class="hl-orange">costs</span></h3>
-            <p>Pick what earns and what costs — including the kind of website work you do.</p>
+            <p>Sort your Mac and iPhone apps into productive and unproductive lists, and describe the kind of website work you do. Tythe uses your choices — plus optional Apple Intelligence on Mac — so Safari and Chrome pages can earn or spend credits too.</p>
           </div>
           <video class="step-visual" src="media/how-choose.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Choosing productive and unproductive apps, then typing a work definition"></video>
         </div>
@@ -84,7 +184,7 @@
           <div class="step-copy">
             <span class="step-num">2</span>
             <h3>Productive work <span class="hl-teal">earns</span> credits</h3>
-            <p>Productive time fills your shared credit balance.</p>
+            <p>Every minute in a productive app or work-related site adds to today's shared credit balance. Mac and iPhone draw from the same pool on iCloud, so focus on either device pays off on both.</p>
           </div>
           <video class="step-visual" src="media/how-earn.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Credits climbing while editing video"></video>
         </div>
@@ -93,7 +193,7 @@
           <div class="step-copy">
             <span class="step-num">3</span>
             <h3>Unproductive screen time <span class="hl-orange">spends</span> them</h3>
-            <p>Unproductive apps and sites spend those credits, on Mac or iPhone.</p>
+            <p>When you open unproductive apps or distraction sites, credits tick down one minute at a time — on Mac or iPhone. Productive and neutral apps keep running; only the distractions spend your balance.</p>
           </div>
           <video class="step-visual" src="media/how-spend.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Credits counting down while scrolling social media"></video>
         </div>
@@ -102,7 +202,7 @@
           <div class="step-copy">
             <span class="step-num">4</span>
             <h3>Run out, and they <span class="hl-orange">lock</span></h3>
-            <p>Hit zero and they lock until you earn more.</p>
+            <p>At zero credits, unproductive apps lock: Screen Time's shield on iPhone and a frosted overlay on Mac. Do more productive work — or optional exercise on iPhone — and they unlock again without turning the whole system off.</p>
           </div>
           <video class="step-visual" src="media/how-lock.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Apps locking when the credit balance hits zero"></video>
         </div>
@@ -228,6 +328,27 @@
       </div>
     </section>
 
+    <section class="learn" id="learn">
+      <div class="wrap">
+        <h2 class="section-title reveal">Learn about Tythe</h2>
+        <p class="learn-intro reveal">Plain-language guides if you're comparing screen-time apps or explaining Tythe to someone else.</p>
+        <div class="learn-grid">
+          <a class="tile learn-tile reveal" href="what-is-tythe.html">
+            <h3>What is Tythe?</h3>
+            <p>Definition, credit balance, and who it's for on Mac and iPhone.</p>
+          </a>
+          <a class="tile learn-tile reveal" href="earn-screen-time-mac-iphone.html">
+            <h3>Earn screen time</h3>
+            <p>How earning and spending credits works across your devices.</p>
+          </a>
+          <a class="tile learn-tile reveal" href="tythe-vs-app-blockers.html">
+            <h3>Tythe vs blockers</h3>
+            <p>Why earn-and-spend feels different from banning apps outright.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <section class="faq" id="faq">
       <div class="wrap narrow">
         <h2 class="section-title reveal">Questions</h2>
@@ -279,7 +400,13 @@
       <a class="dodo-badge" href="https://dodolaunch.com/p/tythe?ref=badge" target="_blank" rel="noopener noreferrer">
         <img src="https://dodolaunch.com/badge/tythe?theme=light" alt="Tythe on DodoLaunch" width="200" height="54">
       </a>
-      <span><a href="support.html">Support</a> &middot; <a href="privacy.html">Privacy policy</a></span>
+      <span>
+        <a href="what-is-tythe.html">About</a> &middot;
+        <a href="earn-screen-time-mac-iphone.html">Earn screen time</a> &middot;
+        <a href="tythe-vs-app-blockers.html">vs blockers</a> &middot;
+        <a href="support.html">Support</a> &middot;
+        <a href="privacy.html">Privacy policy</a>
+      </span>
     </div>
   </footer>
   <script src="site.js" defer></script>
