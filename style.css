@@ -933,12 +933,6 @@ video.step-visual {
 
 .learn { padding-top: 0; }
 
-.learn-intro {
-  color: var(--muted);
-  max-width: 42rem;
-  margin: -12px 0 28px;
-}
-
 .learn-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
