@@ -10,6 +10,7 @@ Productive work on your Mac or iPhone earns credits. Unproductive screen time sp
 - [What is Tythe?](https://trytythe.com/what-is-tythe.html): definition, who it is for, platforms
 - [Earn screen time on Mac and iPhone](https://trytythe.com/earn-screen-time-mac-iphone.html): credit economy and shared balance
 - [Tythe vs app blockers](https://trytythe.com/tythe-vs-app-blockers.html): how Tythe differs from block-everything tools
+- [Stop YouTube distractions without blocking YouTube](https://trytythe.com/stop-youtube-distractions-mac.html): short video and explanation of keeping work videos open on a Mac
 - [Join the beta](https://trytythe.com/beta.html): TestFlight install
 - [Support](https://trytythe.com/support.html): contact and troubleshooting
 - [Privacy policy](https://trytythe.com/privacy.html)
